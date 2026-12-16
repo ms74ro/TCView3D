@@ -22,17 +22,24 @@ Side effect: Ctrl+Q on a ZIP archive no longer shows the readme inside it.
 ## Controls
 Buttons in the top-right corner of the view: Iso / Front / Top / Right (preset views), Solid-Edges-Wire, Smooth-Flat, Fit.
 In the Quick View panel (Ctrl+Q) the plugin never takes the keyboard focus, so arrow keys keep moving through the file list; use the buttons and the mouse there.
-Keyboard shortcuts (only in F3 Lister):
+### Mouse (F3 Lister and Quick View)
 
 | Input | Action |
 |---|---|
-| Left mouse drag | rotate (Z-up turntable) |
+| Left drag | rotate (Z-up turntable) |
 | Right/middle drag | pan |
-| Wheel, `+` / `-` | zoom |
+| Wheel | zoom |
+| Double-click | reset view |
+
+### Keyboard (F3 Lister only, **not** in Quick View)
+
+| Key | Action |
+|---|---|
 | Arrow keys | rotate in steps |
+| `+` / `-` | zoom |
 | `W` | cycle solid / solid + edges / wireframe |
 | `S` | toggle smooth / flat shading |
-| `F`, Home, double-click | reset view |
+| `F`, Home | reset view |
 | Esc, N, P ... | passed to Lister (close, next/previous file) |
 
 No DLLs needed: OpenCascade 8.0.1 is linked statically (x64), own inflate for 3MF, OpenGL 1.x.
