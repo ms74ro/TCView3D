@@ -1,0 +1,5 @@
+[plugininstall]
+description=3D model viewer (STL, 3MF, STEP) - ms74ro
+type=wlx
+file=View3D.wlx
+defaultdir=View3D
